@@ -1,0 +1,13 @@
+[package]
+name        = "ttsr_engine"
+version     = "0.1.0"
+edition     = "2021"
+description = "TTSR Diagnostic Engine — Type-Collapse Threshold (TCT) for Communication Scholars"
+authors     = ["GoodTechtactics LLC / The Root Foundation"]
+
+# No external dependencies by design.
+# The structural claim of TTSR is that Rust's ownership model and type system
+# ARE the digital realization of LoTT. If the code doesn't compile, the
+# ontological invariant has failed. External crates would add noise to that proof.
+
+[dependencies]
